@@ -4,6 +4,9 @@
  * Plugin URI:  https://github.com/vettryx/vettryx-wp-core
  * Description: Solução de branding e copyright dinâmico para clientes VETTRYX Tech.
  * Version:     1.2.0
+ * Requires at least: 6.4
+ * Requires PHP: 8.2
+ * Text Domain: vettryx-wp-site-signature
  * Author:      VETTRYX Tech
  * Author URI:  https://vettryx.com.br
  * License:     Proprietária (Uso Comercial Exclusivo)
